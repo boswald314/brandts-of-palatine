@@ -4,7 +4,7 @@
     "subtitle": "OF PALATINE",
     "phone": "847-496-4388"
   },
-  "revision": "9/25",
+  "revision": "6/26",
   "disclaimer": "Consuming raw or undercooked meats, poultry, seafood, shellfish or eggs may increase your risk of food borne illness.",
   "pages": [
     {
@@ -20,7 +20,7 @@
             [
               {
                 "name": "Jack's Boneless Wings",
-                "price": "14.25",
+                "price": "14.75",
                 "desc": "tossed in hot, mild, bbq, garlic parm, teriyaki, bang bang, or spicy honey garlic"
               },
               {
@@ -30,37 +30,37 @@
               },
               {
                 "name": "Homemade Potato Skins (6)",
-                "price": "11.50",
+                "price": "11.95",
                 "desc": "cheese, bacon, green onion.  add pulled pork 3.50"
               },
               {
                 "name": "BBQ Rib Appetizer",
-                "price": "Half 14.95    Full 20.95"
+                "price": "Half 15.75    Full 21.75"
               },
               {
                 "name": "Chicken Strips Appetizer",
-                "price": "13.99",
+                "price": "14.50",
                 "desc": "homemade batter, made to order"
               },
               {
                 "name": "Onion Rings",
-                "price": "11.50"
+                "price": "11.95"
               }
             ],
             [
               {
                 "name": "Homemade Wisconsin Cheese Curds",
-                "price": "13.25",
+                "price": "13.50",
                 "desc": "fresh, made to order in our homemade batter"
               },
               {
                 "name": "Homemade Fried Pickles",
-                "price": "12.25",
+                "price": "12.50",
                 "desc": "fresh, made to order in our homemade batter"
               },
               {
                 "name": "Firecracker Shrimp",
-                "price": "14.50",
+                "price": "14.95",
                 "desc": "fresh, made to order in our homemade batter, tossed in Bang Bang sauce"
               },
               {
@@ -74,7 +74,7 @@
               },
               {
                 "name": "Breaded Mushrooms",
-                "price": "10.50"
+                "price": "10.75"
               }
             ]
           ]
@@ -83,7 +83,7 @@
           "id": "the-burger",
           "title": "The Brandt's Burger",
           "layout": "feature",
-          "price": "15.50",
+          "price": "15.95",
           "desc": [
             "Our famous, preservative free, fresh ground combo of short loin and deep chuck ½ lbs burger - made to order",
             "Served with lettuce, tomato, onion (raw/grilled/blackened), pickles, choice of potato & homemade coleslaw or baked beans."
@@ -134,31 +134,31 @@
             {
               "name": "Brandt's Sliders",
               "hand": true,
-              "price": "13.50 (2)    15.75 (3)    21.50 (5)"
+              "price": "13.95 (2)    16.20 (3)    21.95 (5)"
             },
             {
               "name": "Patty Melt",
-              "price": "16.50",
+              "price": "16.95",
               "desc": "American cheese, grilled onions on light or dark rye toast"
             },
             {
               "name": "Quesadilla Burger",
-              "price": "16.50",
+              "price": "16.95",
               "desc": "loaded with homemade pico de gallo, a blend of monterey and cheddar cheeses, guacamole, sour cream on a tortilla"
             },
             {
               "name": "Black & Blue Burger",
-              "price": "16.50",
+              "price": "16.95",
               "desc": "cajun spices, grilled onions, topped with our fresh Wisconsin Blue cheese"
             },
             {
               "name": "BBQ Burger",
-              "price": "16.50",
+              "price": "16.95",
               "desc": "bold BBQ sauce, cheddar cheese topped with an onion ring"
             },
             {
               "name": "Sunrise Burger",
-              "price": "18.50",
+              "price": "18.95",
               "desc": "topped with a fried egg, bacon & cheddar cheese"
             }
           ]
@@ -166,27 +166,27 @@
         {
           "id": "bbq-ribs",
           "title": "bbq ribs",
-          "intro": "Famous, fall off the bone!  Served with choice of potato & baked beans or homemade coleslaw",
+          "intro": "Famous, mouth watering, fall off the bone goodness!  Served with choice of potato & baked beans or homemade coleslaw",
           "layout": "split",
           "columns": [
             [
               {
                 "name": "Full Slab",
-                "price": "25.50"
+                "price": "26.50"
               },
               {
                 "name": "Half Slab",
-                "price": "18.50"
+                "price": "19.50"
               }
             ],
             [
               {
                 "name": "Half Slab & Fried Shrimp",
-                "price": "25.50"
+                "price": "25.95"
               },
               {
                 "name": "Half Slab & 2 Sliders",
-                "price": "25.50"
+                "price": "26.50"
               }
             ]
           ]
@@ -195,7 +195,7 @@
           "id": "kids",
           "title": "Brandt's buddies",
           "eyebrow": "For Kids",
-          "intro": "Kids 10 & under - includes milk, juice or soft drink, choice of potato and ice cream sandwich  $9.99",
+          "intro": "Kids 10 & under - includes choice of potato, milk or soft drink & ice cream sandwich  $10.50",
           "layout": "split-three",
           "columns": [
             [
@@ -203,21 +203,21 @@
                 "name": "Brandt's Sliders (2)"
               },
               {
-                "name": "Mac & Cheese"
+                "name": "Grilled Cheese"
               }
             ],
             [
               {
                 "name": "Noodles",
-                "desc": "marinara or buttered"
+                "desc": "buttered"
               }
             ],
             [
               {
-                "name": "Chicken Strips"
+                "name": "Chicken Tenders"
               },
               {
-                "name": "Grilled Cheese"
+                "name": "Mac & Cheese"
               }
             ]
           ]
@@ -254,16 +254,16 @@
             [
               {
                 "name": "Chili (Seasonal)",
-                "price": "4.99 / 6.25",
+                "price": "5.50 / 6.95",
                 "desc": "add jalapeno .50¢"
               },
               {
                 "name": "Soup of the Day",
-                "price": "4.99 / 6.25"
+                "price": "5.50 / 6.95"
               },
               {
                 "name": "Bowl of Soup / Side Salad Combo",
-                "price": "12.25"
+                "price": "12.50"
               }
             ]
           ]
@@ -277,16 +277,16 @@
             [
               {
                 "name": "Baja Fish Tacos (3)",
-                "price": "14.99",
+                "price": "15.50",
                 "desc": "grilled cod OR firecracker shrimp, topped with cilantro slaw & chipotle lime sauce"
               },
               {
                 "name": "Catfish Platter - grilled or fried",
-                "price": "15.50"
+                "price": "15.95"
               },
               {
                 "name": "Fish & Chips",
-                "price": "15.50",
+                "price": "15.95",
                 "desc": "homemade battered Cod"
               }
             ],
@@ -302,7 +302,7 @@
               },
               {
                 "name": "Cod Sandwich",
-                "price": "15.50"
+                "price": "15.95"
               }
             ]
           ]
@@ -316,17 +316,17 @@
           "items": [
             {
               "name": "Homemade Chicken Strips",
-              "price": "15.25",
+              "price": "15.75",
               "desc": "fresh, home battered, made to order"
             },
             {
               "name": "Fresh Wisconsin Brat",
-              "price": "13.50",
+              "price": "13.95",
               "desc": "on onion bun with sauerkraut & choice of raw or grilled onions"
             },
             {
               "name": "Chicken Quesadilla",
-              "price": "14.25",
+              "price": "14.50",
               "desc": "loaded with chicken, cheese, jalapenos, onion, side of sour cream    add bacon 1.50    add guacamole 1.25"
             },
             {
@@ -334,48 +334,44 @@
               "price": "14.99"
             },
             {
-              "name": "Corned Beef Sandwich",
-              "price": "15.25"
-            },
-            {
               "name": "Reuben Sandwich",
-              "price": "15.25",
+              "price": "15.75",
               "desc": "topped with sauerkraut & 1000 Island dressing"
             },
             {
               "name": "BLT",
-              "price": "12.75",
+              "price": "12.95",
               "desc": "bacon, lettuce, tomato on sourdough.  mayo on request"
             },
             {
               "name": "Chicken Sandwich",
-              "price": "15.25",
+              "price": "15.50",
               "desc": "grilled or fried, choose plain, buffalo or bbq sauce    add cheese 1.00"
             },
             {
               "name": "BBQ Chicken Wrap",
-              "price": "14.99",
+              "price": "15.25",
               "desc": "bold bbq sauce, cheddar, tortilla strips, red onion, lettuce, tomato with ranch dressing on spinach tortilla"
             },
             {
               "name": "Southwest Chicken Wrap",
-              "price": "14.99",
+              "price": "15.25",
               "desc": "black beans, corn, homemade pico de gallo, sour cream, guacamole, Jack & Cheddar cheeses, lettuce, jalapeno cheese tortilla"
             },
             {
               "name": "Buffalo Chicken Wrap",
-              "price": "14.99",
+              "price": "15.25",
               "desc": "cheddar cheese, lettuce, tomato, bacon & blue cheese or ranch dressing on flour tortilla"
             },
             {
               "name": "Grilled Chicken Wrap",
-              "price": "14.99",
+              "price": "15.25",
               "desc": "lettuce, tomato, bacon, choice of cheese and dressing on flour tortilla"
             },
             {
               "name": "Grilled Cheese Sandwich",
               "price": "11.75",
-              "desc": "choice of cheese, tomato optional.  add bacon 1.50    Make it a combo with a cup of soup - add 4.75"
+              "desc": "choice of cheese, tomato optional.  add bacon 1.50    Make it a combo with a cup of soup - add 4.95"
             }
           ]
         },
@@ -391,7 +387,7 @@
               "name": "Steak Fries"
             },
             {
-              "name": "Homemade Potato Chips"
+              "name": "Home Cut Chips"
             },
             {
               "name": "Sweet Potato Fries (add .99¢)"
@@ -407,32 +403,18 @@
         {
           "id": "beverages",
           "title": "beverages",
-          "layout": "split-three",
+          "layout": "split",
           "columns": [
             [
               {
                 "name": "Bottled Root Beer",
-                "price": "3.50"
-              },
-              {
-                "name": "Milk, plain or chocolate",
-                "price": "sm 1.75 / lg 3.00"
-              }
-            ],
-            [
-              {
-                "name": "Coffee or Hot Tea",
-                "price": "2.50"
-              },
-              {
-                "name": "Hot Chocolate",
-                "price": "3.00"
+                "price": "3.75"
               }
             ],
             [
               {
                 "name": "Fountain (Free Refills)",
-                "price": "3.79",
+                "price": "3.89",
                 "desc": "Coke, Diet Coke, Sprite, Cherry Coke, Iced Tea, Pink Lemonade, Ginger Ale"
               }
             ]
